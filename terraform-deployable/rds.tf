@@ -39,7 +39,7 @@ resource "aws_db_instance" "main" {
   identifier = "${var.project_name}-${var.environment}-db"
 
   engine               = "postgres"
-  engine_version       = "14.13"
+  engine_version       = "14.17"
   instance_class       = var.db_instance_class
   allocated_storage    = 20
   max_allocated_storage = 20  # オートスケーリング無効
